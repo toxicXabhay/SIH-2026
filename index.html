@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CMPDI Reporting Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <div>
+          <p class="eyebrow">AI Reporting Suite</p>
+          <h1 id="companyName">CMPDI / CIL subsidiaries</h1>
+        </div>
+        <div class="status-pill" id="periodBadge">FY 2026-27 | Quarter 1</div>
+      </div>
+    </header>
+
+    <main class="container layout">
+      <section class="hero card">
+        <div>
+          <p class="section-label">Operational region</p>
+          <h2 id="regionName">Eastern Coalfields and associated mining units</h2>
+        </div>
+        <div class="monitoring-tag">
+          <span class="live-dot"></span>
+          AI-ready monitoring active
+        </div>
+      </section>
+
+      <section id="kpiGrid" class="kpi-grid" aria-label="Key performance indicators"></section>
+
+      <section class="chart-grid">
+        <article class="card chart-panel">
+          <div class="panel-head">
+            <h3>Production vs target</h3>
+            <span class="positive-chip">+7.2% YoY</span>
+          </div>
+          <div id="productionChart" class="chart-wrap"></div>
+        </article>
+
+        <article class="card chart-panel">
+          <div class="panel-head">
+            <h3>Coal quality mix</h3>
+            <span class="secondary-chip">High-grade share</span>
+          </div>
+          <div class="quality-layout">
+            <div id="qualityDonut" class="donut-chart" aria-label="Coal quality mix chart"></div>
+            <ul id="qualityList" class="legend-list"></ul>
+          </div>
+        </article>
+      </section>
+
+      <section class="chart-grid">
+        <article class="card chart-panel">
+          <div class="panel-head">
+            <h3>Regional performance</h3>
+            <span class="secondary-chip">Avg 90.4</span>
+          </div>
+          <div id="regionChart" class="bar-chart" aria-label="Regional performance"></div>
+        </article>
+
+        <article class="card chart-panel">
+          <div class="panel-head">
+            <h3>Environmental scorecard</h3>
+            <span class="secondary-chip">Low residual risk</span>
+          </div>
+          <div id="envChart" class="env-chart"></div>
+        </article>
+      </section>
+
+      <section class="bottom-grid">
+        <article class="card insights-card">
+          <h3>AI-generated insights</h3>
+          <div id="insightList" class="insight-list"></div>
+        </article>
+
+        <article class="card table-card">
+          <h3>Mine-level status</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Mine</th>
+                  <th>Status</th>
+                  <th>Risk</th>
+                  <th>Efficiency</th>
+                </tr>
+              </thead>
+              <tbody id="mineTable"></tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+
+      <section class="card summary-card">
+        <div class="summary-header">
+          <div>
+            <p class="section-label">Executive summary</p>
+            <h3>AI-generated operational readout</h3>
+          </div>
+          <div id="apiStatus" class="api-status">Connecting...</div>
+        </div>
+        <p id="reportSummary" class="summary-text"></p>
+      </section>
+    </main>
+
+    <script src="app.js?v=2"></script>
+  </body>
+</html>
